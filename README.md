@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<img width="399" height="400" alt="image" src="https://github.com/user-attachments/assets/cdb60967-c466-4760-b10e-82c8797c616f" />
+<img width="399" height="400" alt="image" src="https://media.licdn.com/dms/image/v2/D4E03AQE1AQDJ2Vx54g/profile-displayphoto-crop_800_800/B4EZmg6jggIUAQ-/0/1759341330474?e=1762387200&v=beta&t=wOnFA0g1_xpVYMevkKIvh6OSKq3go_tATxrvw69y0Sc" />
 
 LinkedIn: www.linkedin.com/in/caliese-beckford
 
