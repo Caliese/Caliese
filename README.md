@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-<img width="399" height="400" alt="image" src="https://media.licdn.com/dms/image/v2/D4E03AQE1AQDJ2Vx54g/profile-displayphoto-crop_800_800/B4EZmg6jggIUAQ-/0/1759341330474?e=1762387200&v=beta&t=wOnFA0g1_xpVYMevkKIvh6OSKq3go_tATxrvw69y0Sc" />
-
 LinkedIn: www.linkedin.com/in/caliese-beckford
 
 email: cbeckford@claflin.edu
@@ -23,6 +21,8 @@ I major in Bioinformatics and minor in Computer Science, passionate about levera
 
 <!--
 **Caliese/Caliese** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+<img width="399" height="400" alt="image" src="https://media.licdn.com/dms/image/v2/D4E03AQE1AQDJ2Vx54g/profile-displayphoto-crop_800_800/B4EZmg6jggIUAQ-/0/1759341330474?e=1762387200&v=beta&t=wOnFA0g1_xpVYMevkKIvh6OSKq3go_tATxrvw69y0Sc" />
 
 Here are some ideas to get you started:
 
