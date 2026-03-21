@@ -12,8 +12,6 @@ I major in Bioinformatics and minor in Computer Science, passionate about levera
 
 🧬 Experience: Research in protein design, neural networks for medical imaging, and epigenetics
 
-🌍 Leadership: President of the Global Student Organization and active in STEM initiatives
-
 🎯 Goal: Innovate at the intersection of tech and life sciences to improve healthcare outcomes
 
 💡 Always open to collaboration, learning, and building impactful projects!
