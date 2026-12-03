@@ -1,20 +1,49 @@
-## Hi there 👋
+## Hi there
+
+# Biotechnology Master's Student | Bioinformatics | Computational Biology
+I'm a graduate student pursuing a Master's in Biotechnology with a concentration in Bioinformatics. I'm interested in using computational approaches, machine learning, and biological data analysis to investigate complex biological and biomedical problems.
+
+My research interests include computational biology, cancer genomics, precision medicine, biomedical data science, and the application of machine learning to healthcare.
+
+## 🔬 Research & Technical Experience
+
+Biomedical Machine Learning: Developing deep learning approaches for medical image classification, including peripheral arterial disease diagnosis using CT angiography.
+
+Cancer Bioinformatics: Analyzing single-cell RNA sequencing data and exploring computational approaches to characterize tumor microenvironments.
+
+Computational Structural Biology: Exploring protein design and molecular interactions using PyRosetta and related tools.
+
+Genomics & Bioinformatics: Working with genome assembly, genome evaluation, sequence analysis, and high-performance computing.
+
+Epigenetics & Molecular Biology: Experience with molecular techniques, gene expression analysis, and genomic variant investigation.
+
+## 💻 Technical Skills
+
+Programming: Python, R, Bash
+
+Bioinformatics & Data Science: Seurat, TensorFlow, PyTorch, MONAI
+
+Computational Biology: PyRosetta, PyMOL, LigandMPNN, sequence analysis, genome assembly
+
+Tools & Platforms: Linux, GitHub, Jupyter Notebook, SLURM, HPC
+
+## 🎯 Current Interests
+
+Cancer genomics and computational oncology
+
+Machine learning for disease detection and biomarker discovery
+
+Genomic variation and precision medicine
+
+Biomedical data science and health informatics
+
+Reproducible computational research
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with researchers, computational biologists, bioinformaticians, and professionals working at the intersection of biology, medicine, and data science.
 
 LinkedIn: www.linkedin.com/in/caliese-beckford
-
-email: cbeckford@claflin.edu
-
-# About Me
-👋 Hi, I’m Caliese
-I major in Bioinformatics and minor in Computer Science, passionate about leveraging AI/ML, computational biology, and data analytics to solve real-world problems in healthcare and technology.
-
-🔍 Interests: Biomedical data science, machine learning, and public health informatics
-
-🧬 Experience: Research in protein design, neural networks for medical imaging, and epigenetics
-
-🎯 Goal: Innovate at the intersection of tech and life sciences to improve healthcare outcomes
-
-💡 Always open to collaboration, learning, and building impactful projects!
 
 
 <!--
