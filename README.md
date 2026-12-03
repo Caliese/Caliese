@@ -1,4 +1,4 @@
-## Hi there
+## Hi there!
 
 # Biotechnology Master's Student | Bioinformatics | Computational Biology
 I'm a graduate student pursuing a Master's in Biotechnology with a concentration in Bioinformatics. I'm interested in using computational approaches, machine learning, and biological data analysis to investigate complex biological and biomedical problems.
